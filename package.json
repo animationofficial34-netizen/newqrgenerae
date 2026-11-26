@@ -1,0 +1,28 @@
+{
+  "name": "vibrant-qr",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bwip-js/browser": "^4.5.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^0.468.0",
+    "next": "^14.2.24",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  },
+  "description": "Free browser-based QR code and barcode utilities"
+}

@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function ContentPage({title,children}:{title:string;children:React.ReactNode}) {return <main className="contentpage"><header className="nav"><a className="brand" href="/">Vibrant<span className="brandaccent">QR</span></a><Link className="navcta" href="/">Home</Link></header><article><h1>{title}</h1>{children}<p><Link href="/">← Back to Vibrant QR</Link></p></article><footer><div>Vibrant QR · Managed by <b>Harshit Jirati</b></div></footer></main>}

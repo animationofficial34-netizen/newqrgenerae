@@ -1,0 +1,3 @@
+import type { Metadata } from 'next'; import './globals.css';
+export const metadata: Metadata = { title:{default:'Vibrant QR — Free QR & Barcode Tools',template:'%s | Vibrant QR'}, description:'Create customizable QR codes for links, Wi-Fi, WhatsApp, email, payments and contacts. Scan QR images and generate barcodes free.', keywords:['free QR code generator','WiFi QR generator','WhatsApp QR','barcode generator'], robots:{index:true,follow:true}, openGraph:{title:'Vibrant QR — Free QR & Barcode Tools',description:'Create, customize and scan QR codes with free browser-based tools.',type:'website'}, };
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
